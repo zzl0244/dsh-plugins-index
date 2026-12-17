@@ -44,6 +44,18 @@ dsh plugin --profile web add git+https://github.com/zzl0244/dsh-session-mytrash.
 dsh plugin --profile web add git+https://github.com/zzl0244/dsh-model-fallback-mini.git
 ```
 
+## 局域网直连安装（不需要外网）
+
+同一局域网的机器可以直接从 NAS 上的只读包仓库拉预编译包（**不碰 GitHub、不碰 npm**）：
+
+```bash
+dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-handoff-lite-0.1.0.tgz
+dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-mytrash-0.2.0.tgz
+dsh plugin --profile web add http://192.168.2.108:8901/dsh-model-fallback-mini-0.1.0.tgz
+```
+
+浏览器打开 <http://192.168.2.108:8901/> 可以看到当前可用的包。
+
 ## 收录的插件
 
 | 插件 | 版本 | 说明 |
