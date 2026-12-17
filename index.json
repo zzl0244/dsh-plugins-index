@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "title": {
+    "en": "zzl0244's DSH plugins",
+    "zh": "zzl0244 的 DSH 插件"
+  },
+  "description": {
+    "en": "Personal plugin index for the DeepSeek Harness: session handoff, session trash and model fallback bundles.",
+    "zh": "DeepSeek Harness 的个人插件索引：会话交接、会话回收站、模型兜底三个插件包。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": {
+        "title": {
+          "en": "Tools",
+          "zh": "工具"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-model-fallback-mini",
+      "title": {
+        "en": "Model fallback",
+        "zh": "模型兜底"
+      },
+      "description": {
+        "en": "When the primary model hits a quota limit, a rate limit, an authentication failure or a provider outage, the same turn switches to a fallback route instead of failing.",
+        "zh": "主模型额度耗尽、被限流、鉴权失败或服务不可用时，在同一轮内切换到备用模型继续，而不是直接失败。"
+      },
+      "icon": "https://raw.githubusercontent.com/zzl0244/dsh-model-fallback-mini/main/icon.svg",
+      "author": "zzl0244",
+      "homepage": "https://github.com/zzl0244/dsh-model-fallback-mini",
+      "repository": {
+        "url": "https://github.com/zzl0244/dsh-model-fallback-mini"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "fallback",
+          "llm",
+          "model",
+          "quota",
+          "兜底"
+        ],
+        "labels": []
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797495636,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zzl0244/dsh-model-fallback-mini.git",
+            "commit": "940d136c60998648e322e3431e507e553510f83a"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-session-handoff-lite",
+      "title": {
+        "en": "Session handoff (lite)",
+        "zh": "会话交接（极简）"
+      },
+      "description": {
+        "en": "Creates one sibling session in the current workspace and delivers a fixed-format handoff summary (background / findings / next). The new session only receives the background and waits for the user — the handoff never executes by itself.",
+        "zh": "在当前工作区新建一个同级会话，投递一次格式固定的交接摘要（背景 / 已知结论 / 接下来要做）。新会话只承接背景、静待用户指令，交接不会自动执行。"
+      },
+      "icon": "https://raw.githubusercontent.com/zzl0244/dsh-session-handoff-lite/main/icon.svg",
+      "author": "zzl0244",
+      "homepage": "https://github.com/zzl0244/dsh-session-handoff-lite",
+      "repository": {
+        "url": "https://github.com/zzl0244/dsh-session-handoff-lite"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "handoff",
+          "session",
+          "context",
+          "交接"
+        ],
+        "labels": []
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797495636,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zzl0244/dsh-session-handoff-lite.git",
+            "commit": "de67915e5aad14148cf1c058b4a8022577514ac3"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-session-mytrash",
+      "title": {
+        "en": "Session trash",
+        "zh": "会话回收站"
+      },
+      "description": {
+        "en": "Moves sessions into a trash that is independent of the native archive: configurable retention (14 days by default), a grace window before permanent deletion, automatic adoption after a handoff, and manual restore.",
+        "zh": "把会话移进独立于原生归档的回收站：可自定义保留期（默认 14 天），到期先进入反悔窗口再永久清理；交接完成后旧会话自动入站；支持手动还原。"
+      },
+      "icon": "https://raw.githubusercontent.com/zzl0244/dsh-session-mytrash/main/icon.svg",
+      "author": "zzl0244",
+      "homepage": "https://github.com/zzl0244/dsh-session-mytrash",
+      "repository": {
+        "url": "https://github.com/zzl0244/dsh-session-mytrash"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "trash",
+          "cleanup",
+          "retention",
+          "session",
+          "回收站"
+        ],
+        "labels": []
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797495636,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zzl0244/dsh-session-mytrash.git",
+            "commit": "c10c9aeb1fa662b8bac0f021f16867f20631b4a2"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
