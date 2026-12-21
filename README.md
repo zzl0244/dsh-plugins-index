@@ -50,7 +50,7 @@ dsh plugin --profile web add git+https://github.com/zzl0244/dsh-model-fallback-m
 
 ```bash
 dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-handoff-lite-0.1.0.tgz
-dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-mytrash-0.2.0.tgz
+dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-mytrash-0.2.1.tgz
 dsh plugin --profile web add http://192.168.2.108:8901/dsh-model-fallback-mini-0.1.0.tgz
 ```
 
@@ -61,7 +61,7 @@ dsh plugin --profile web add http://192.168.2.108:8901/dsh-model-fallback-mini-0
 | 插件 | 版本 | 说明 |
 |---|---|---|
 | `dsh-session-handoff-lite` | 0.1.0 | 极简会话交接：在当前工作区建同级会话，投递一次格式固定的交接摘要 |
-| `dsh-session-mytrash` | 0.2.0 | 会话回收站：保留期、反悔窗口、交接后自动入站、手动还原 |
+| `dsh-session-mytrash` | 0.2.1 | 会话回收站：保留期、反悔窗口、交接后自动入站、手动还原 |
 | `dsh-model-fallback-mini` | 0.1.0 | 模型兜底：主模型额度/限流/鉴权/服务不可用时同轮切备用模型 |
 
 ## 索引格式

@@ -51,11 +51,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797495636,
+          "publishTimestamp": 1797499365,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-model-fallback-mini.git",
-            "commit": "940d136c60998648e322e3431e507e553510f83a"
+            "commit": "c827ba7354af9c89352288021727ff82ea65c319"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
@@ -92,11 +92,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1797495636,
+          "publishTimestamp": 1797499359,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-session-handoff-lite.git",
-            "commit": "de67915e5aad14148cf1c058b4a8022577514ac3"
+            "commit": "103f838f0cef5be522fb4be5200752962b03a584"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
@@ -133,12 +133,12 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1797495636,
+          "version": "0.2.1",
+          "publishTimestamp": 1797826718,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-session-mytrash.git",
-            "commit": "c10c9aeb1fa662b8bac0f021f16867f20631b4a2"
+            "commit": "a6ad53819b2b99759492a1ad33eadf624ffda38a"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
