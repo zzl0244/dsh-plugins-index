@@ -50,12 +50,12 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1797902400,
+          "version": "0.2.1",
+          "publishTimestamp": 1797986835,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-model-fallback-mini.git",
-            "commit": "eed63e52d31ff7d464e4c86318bf8941dad70123"
+            "commit": "1560def933bb1aaf3b52250ab0cede222021e1ee"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
