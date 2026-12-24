@@ -182,12 +182,12 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798102834,
+          "version": "0.2.2",
+          "publishTimestamp": 1798112700,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-vercel-tokenpass-usage.git",
-            "commit": "cfe1baa6694ea518b7b37bb2f24d91ed6ff07a16"
+            "commit": "788ee2091dafd4b2cf14504ac7782ba10a584c52"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.4.0-0"
