@@ -42,6 +42,7 @@ git config --global http.proxy http://<nas-lan-ip>:20171
 dsh plugin --profile web add git+https://github.com/zzl0244/dsh-session-handoff-lite.git
 dsh plugin --profile web add git+https://github.com/zzl0244/dsh-session-mytrash.git
 dsh plugin --profile web add git+https://github.com/zzl0244/dsh-model-fallback-mini.git
+dsh plugin --profile web add git+https://github.com/zzl0244/dsh-vercel-tokenpass-usage.git
 ```
 
 ## 局域网直连安装（不需要外网）
@@ -49,9 +50,10 @@ dsh plugin --profile web add git+https://github.com/zzl0244/dsh-model-fallback-m
 同一局域网的机器可以直接从 NAS 上的只读包仓库拉预编译包（**不碰 GitHub、不碰 npm**）：
 
 ```bash
-dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-handoff-lite-0.1.0.tgz
-dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-mytrash-0.2.1.tgz
-dsh plugin --profile web add http://192.168.2.108:8901/dsh-model-fallback-mini-0.1.0.tgz
+dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-handoff-lite-0.1.1.tgz
+dsh plugin --profile web add http://192.168.2.108:8901/dsh-session-mytrash-0.2.2.tgz
+dsh plugin --profile web add http://192.168.2.108:8901/dsh-model-fallback-mini-0.2.2.tgz
+dsh plugin --profile web add http://192.168.2.108:8901/dsh-vercel-tokenpass-usage-0.1.0.tgz
 ```
 
 浏览器打开 <http://192.168.2.108:8901/> 可以看到当前可用的包。
@@ -60,9 +62,10 @@ dsh plugin --profile web add http://192.168.2.108:8901/dsh-model-fallback-mini-0
 
 | 插件 | 版本 | 说明 |
 |---|---|---|
-| `dsh-session-handoff-lite` | 0.1.0 | 极简会话交接：在当前工作区建同级会话，投递一次格式固定的交接摘要 |
-| `dsh-session-mytrash` | 0.2.1 | 会话回收站：保留期、反悔窗口、交接后自动入站、手动还原 |
-| `dsh-model-fallback-mini` | 0.1.0 | 模型兜底：主模型额度/限流/鉴权/服务不可用时同轮切备用模型 |
+| `dsh-session-handoff-lite` | 0.1.1 | 极简会话交接：在当前工作区建同级会话，投递一次格式固定的交接摘要 |
+| `dsh-session-mytrash` | 0.2.2 | 会话回收站：保留期、反悔窗口、交接后自动入站、手动还原 |
+| `dsh-model-fallback-mini` | 0.2.2 | 模型兜底：主模型额度/限流/鉴权/服务不可用时同轮切备用模型 |
+| `dsh-vercel-tokenpass-usage` | 0.1.0 | Vercel Token Pass 用量条：5h 窗口与月度额度、悬停明细、点击刷新 |
 
 ## 索引格式
 

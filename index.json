@@ -5,8 +5,8 @@
     "zh": "zzl0244 的 DSH 插件"
   },
   "description": {
-    "en": "Personal plugin index for the DeepSeek Harness: session handoff, session trash and model fallback bundles.",
-    "zh": "DeepSeek Harness 的个人插件索引：会话交接、会话回收站、模型兜底三个插件包。"
+    "en": "Personal plugin index for the DeepSeek Harness: session handoff, session trash, model fallback and Vercel Token Pass usage bundles.",
+    "zh": "DeepSeek Harness 的个人插件索引：会话交接、会话回收站、模型兜底、Vercel Token Pass 用量四个插件包。"
   },
   "metadata": {
     "categories": {
@@ -14,6 +14,12 @@
         "title": {
           "en": "Tools",
           "zh": "工具"
+        }
+      },
+      "usage": {
+        "title": {
+          "en": "Usage",
+          "zh": "用量"
         }
       }
     },
@@ -142,6 +148,49 @@
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-vercel-tokenpass-usage",
+      "title": {
+        "en": "Vercel Token Pass usage",
+        "zh": "Vercel Token Pass 用量"
+      },
+      "description": {
+        "en": "Shows the Vercel Token Pass 5-hour window and monthly credit usage next to the DSH model selector: remaining-percentage bars, hover details, click-to-refresh, host-side caching and automatic refresh.",
+        "zh": "在 DSH 模型选择器旁显示 Vercel Token Pass 的 5 小时窗口与月度额度用量：按剩余百分比画进度条、悬停看明细、点击刷新；Host 侧缓存并自动刷新。"
+      },
+      "icon": "https://raw.githubusercontent.com/zzl0244/dsh-vercel-tokenpass-usage/main/icon.svg",
+      "author": "zzl0244",
+      "homepage": "https://github.com/zzl0244/dsh-vercel-tokenpass-usage",
+      "repository": {
+        "url": "https://github.com/zzl0244/dsh-vercel-tokenpass-usage"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": [
+          "vercel",
+          "ai-gateway",
+          "token-pass",
+          "usage",
+          "credits",
+          "用量"
+        ],
+        "labels": []
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798089458,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zzl0244/dsh-vercel-tokenpass-usage.git",
+            "commit": "380ca042f120b9eb6408649dc1efe57d7109e238"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.4.0-0"
           }
         }
       ]
