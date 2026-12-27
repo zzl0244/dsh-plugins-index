@@ -56,15 +56,15 @@
       },
       "versions": [
         {
-          "version": "0.2.2",
-          "publishTimestamp": 1798000227,
+          "version": "0.2.3",
+          "publishTimestamp": 1798367542,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-model-fallback-mini.git",
-            "commit": "f42039ad5e9d557d011b6c13f35cd0854cf0a04b"
+            "commit": "3ddf95a754b0c63be3b598bbbf1cd31aad98eca8"
           },
           "engines": {
-            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+            "dsh": ">=0.4.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -97,15 +97,15 @@
       },
       "versions": [
         {
-          "version": "0.1.1",
-          "publishTimestamp": 1797902395,
+          "version": "0.1.2",
+          "publishTimestamp": 1798367542,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-session-handoff-lite.git",
-            "commit": "b4dea0265cf1e03cafa462a9a4e77bdab0841d5d"
+            "commit": "ed9319363a6da7d18d3e40fb76617dba1b69620d"
           },
           "engines": {
-            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+            "dsh": ">=0.3.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -139,15 +139,15 @@
       },
       "versions": [
         {
-          "version": "0.2.2",
-          "publishTimestamp": 1797902405,
+          "version": "0.2.3",
+          "publishTimestamp": 1798367542,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-session-mytrash.git",
-            "commit": "9389142fd2f6755a8da4fdb381f081f543497608"
+            "commit": "9250455ec1f71f9f808ebd0ddfec72d76abb710c"
           },
           "engines": {
-            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+            "dsh": ">=0.3.0-rc.1 <0.5.0-0"
           }
         }
       ]
@@ -182,15 +182,15 @@
       },
       "versions": [
         {
-          "version": "0.2.2",
-          "publishTimestamp": 1798112700,
+          "version": "0.2.3",
+          "publishTimestamp": 1798367542,
           "source": {
             "type": "git",
             "url": "https://github.com/zzl0244/dsh-vercel-tokenpass-usage.git",
-            "commit": "788ee2091dafd4b2cf14504ac7782ba10a584c52"
+            "commit": "38f0ab9ac75f9d40bc78b1aa92e3092643b4af0a"
           },
           "engines": {
-            "dsh": ">=0.2.2-rc.5 <0.4.0-0"
+            "dsh": ">=0.2.2-rc.5 <0.5.0-0"
           }
         }
       ]
